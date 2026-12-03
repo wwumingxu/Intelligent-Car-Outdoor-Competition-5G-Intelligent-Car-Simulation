@@ -56,6 +56,16 @@
 
 画面右上角显示车载摄像头实际画面，下方显示视觉算法处理结果；左侧为摄像头参数和按键控制面板，右下角为赛道设施控制面板。
 
+### 停车区：仿真与实车对照
+
+实车接近库口时，黄色横线会穿过巡线区域。下面对照的是同类场景：仿真回放展示如何沿外侧白线入库，实车截图展示实际的横线和挡板位置。
+
+| 左库引导（离线仿真节选） | 停车区入口（实车摄像头 2） |
+| --- | --- |
+| [![左库仿真：从普通巡线切换到沿左白线引导](docs/examples/parking/left-bay-preview.gif)](docs/examples/parking/left-bay.mp4) | [![实车画面：右侧有蓝色挡板，黄色横线横穿库口](docs/examples/parking/real-entrance.png)](docs/examples/parking/real-entrance.png) |
+
+[左库完整视频](docs/examples/parking/left-bay.mp4) · [右库完整视频](docs/examples/parking/right-bay.mp4) · [实车视觉面板、单帧算法对照及图例](docs/examples/parking/README.md)
+
 ## 视觉算法接口
 
 车载摄像头画面会同时显示：
